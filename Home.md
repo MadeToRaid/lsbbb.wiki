@@ -1,6 +1,6 @@
 ## Requirements
 * You must already have a working install of [phpBB](https://github.com/phpbb/phpbb) version >=3.3
-* You must have the [LandSandBoat] database installed on the same server as phpBB's database
+* You must have the [LandSandBoat](https://github.com/LandSandBoat/server) database installed on the same server as phpBB's database
 
 ## Installation
 `git clone https://github.com/MadeToRaid/lsbbb.git phpbbroot/ext/madetoraid/lsbbb`
